@@ -9,3 +9,6 @@ eclimd.log
 .idea/
 *.iml
 out/
+build/
+.jre-cache/
+.claude/

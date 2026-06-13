@@ -47,6 +47,10 @@ echo "Stripping unnecessary assets..."
 rm -f $ass/*.psd $ass/*/*.psd $ass/*/*/*.psd $ass/*/*/*/*.psd $ass/*/*/*/*/*.psd
 cd "$curdir"
 
+echo "Building macOS app bundle (embedded JRE, fixed launcher)..."
+rm -rf "$dir/Psychobunnies.app"
+"$psychodir/macos/bundle-app.sh" "$dir" "$newversion"
+
 releasedir="Psychobunnies-$newversion"
 echo "Deleting existing release dir ($releasedir)..."
 rm -rf "$releasedir" 2>&1 >/dev/null

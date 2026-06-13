@@ -1,12 +1,27 @@
 Hello!
 
-In order to run this, make sure that you have Java 1.6 or higher installed
-on your computer.
+How to run Psychobunnies:
 
-Once you have verified this, run the executable for your operating sytem.
+    macOS
+        Double-click Psychobunnies.app. It bundles its own Java runtime, so
+        you do NOT need Java installed.
 
-    For Windows, this is Psychobunnies.exe
+        On Apple Silicon (M1/M2/M3...) Macs, the app runs under Rosetta 2. If
+        it isn't installed yet, open Terminal and run:
+            softwareupdate --install-rosetta --agree-to-license
 
-    For Linux and MacOSX, this is Psychobunnies.sh
+        If macOS says the app is "damaged" or "from an unidentified developer"
+        (this happens to apps downloaded from the internet), either right-click
+        the app and choose Open, or remove the download quarantine flag:
+            xattr -dr com.apple.quarantine Psychobunnies.app
+
+        Keep Psychobunnies.app in the same folder as Platformer.jar, lib/ and
+        new-assets/.
+
+    Windows
+        Run Psychobunnies.exe. Requires Java 8 (x86/x64) installed.
+
+    Linux
+        Run Psychobunnies.sh. Requires Java 8 installed.
 
 Have fun!
